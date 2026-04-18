@@ -1,0 +1,25 @@
+# Core FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# YOLO and computer vision
+ultralytics==8.0.200
+opencv-python==4.8.1.78
+
+# Data processing
+numpy==1.24.3
+pandas==2.0.3
+
+# Utilities
+python-multipart==0.0.6  # For handling form data
+pydantic==2.4.2  # For data validation
+pydantic-settings==2.0.3  # For settings management
+python-dotenv==1.0.0  # For environment variables
+
+# Optional but recommended for better performance
+torch==2.1.0  # PyTorch for YOLO (CPU version)
+# For CUDA support (if you have NVIDIA GPU), use instead:
+# torch==2.1.0 --index-url https://download.pytorch.org/whl/cu118
+
+# For better JSON serialization
+orjson==3.9.10  # Faster JSON

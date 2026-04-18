@@ -1,0 +1,45 @@
+:root {
+  /* Brand / Core colors */
+  --color-primary: #1158a3;      /* Lavender */
+  --color-secondary: #81ECEC;    /* Baby Blue */
+  --color-accent: #ccd5ff;       /* Pastel Pink */
+
+  /* Backgrounds & surfaces */
+  --color-bg-app: #FAFAFA;       /* App background */
+  --color-bg-card: #FFFFFF;      /* Cards, panels */
+  --color-border-soft: #EDEDED;  /* Light borders/dividers */
+
+  /* Text colors */
+  --color-text-main: #2D3436;    /* Main text */
+  --color-text-muted: #636E72;   /* Labels, secondary text */
+  --color-text-disabled: #B2BEC3;/* Disabled / placeholder */
+
+  /* Status / feedback colors */
+  --color-status-stress: #FF7E79;   /* Stress alert */
+  --color-status-fatigue: #FFBFA3;  /* Fatigue alert */
+  --color-status-success: #6EF7C8;  /* Success / ok */
+  --color-status-info: #74B9FF;     /* Info / tips */
+
+  /* Soft backgrounds for wellness sections / cards */
+  --color-soft-breathing: #DDEBFF;  /* Light blue */
+  --color-soft-hydration: #E9FFF9;  /* Light mint */
+  --color-soft-stretch: #FFF2E8;    /* Light peach */
+  --color-soft-break: #FFF4F6;      /* Light pink */
+
+  /* Shadows & radii (optional but useful globally) */
+  --shadow-soft: 0 8px 20px rgba(0, 0, 0, 0.06);
+  --shadow-medium: 3px 5px 15px rgba(0, 0, 0, 0.3);
+  --radius-card: 12px;
+  --radius-pill: 999px;
+}
+
+/* Basic global usage example (optional) */
+body {
+  background-color: var(--color-bg-app);
+  color: var(--color-text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.fit {
+  width: fit-content !important;
+}

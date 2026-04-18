@@ -1,0 +1,139 @@
+/* ===== Calibration Page ===== */
+.cal-wrap {
+  display: grid;
+  gap: 16px;
+}
+
+.cal-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.cal-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.cal-cam {
+  height: 56vh;
+  min-height: 360px;
+  border-radius: var(--radius-card);
+  background: #0b0b0b;
+  border: 1px solid var(--color-border-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.cal-cam-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+}
+
+.cal-hud {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.step-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: var(--color-text-main);
+  display: grid;
+  gap: 10px;
+}
+
+.step-title {
+  display: block;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.step-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.step-list li.active .step-title {
+  color: var(--color-primary);
+}
+
+.progress-block {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--color-bg-app);
+  border: 1px solid var(--color-border-soft);
+}
+
+.progress-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 700;
+}
+
+.progress-value {
+  font-size: 12px;
+  color: var(--color-text-main);
+  font-weight: 800;
+}
+
+.progress-bar {
+  margin-top: 10px;
+  height: 10px;
+  background: #fff;
+  border: 1px solid var(--color-border-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--color-primary);
+  box-shadow: 0 10px 22px rgba(162, 155, 254, 0.25);
+}
+
+.cal-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--color-border-soft);
+  background: #fff;
+}
+
+@media (max-width: 1000px) {
+  .cal-grid {
+    grid-template-columns: 1fr;
+  }
+  .cal-header {
+    flex-direction: column;
+  }
+}

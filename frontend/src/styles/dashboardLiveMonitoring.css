@@ -1,0 +1,84 @@
+/* Live Monitoring (enlarged view, not literal fullscreen) */
+.live-wrap {
+  display: grid;
+  gap: 16px;
+}
+
+.live-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.live-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.link-btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Large camera block */
+.live-cam {
+  height: 60vh;              
+  min-height: 420px;
+  width:100%;
+  border-radius: var(--radius-card);
+  background: #0b0b0b;
+  border: 1px solid var(--color-border-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.live-cam-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  gap: 10px;
+}
+
+.live-hud {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hud-chip {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.92);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+/* Bottom quick cards under camera */
+.live-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .live-head {
+    flex-direction: column;
+  }
+  .live-bottom {
+    grid-template-columns: 1fr;
+  }
+  .live-cam {
+    height: 62vh;
+  }
+}

@@ -1,0 +1,83 @@
+.topnav {
+  width: 100%;
+  background: var(--color-bg-card);
+  border-bottom: 1px solid var(--color-border-soft);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.topnav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topnav-brand a {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.topnav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.topnav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: var(--color-text-main);
+}
+
+.topnav-links a:hover {
+  color: var(--color-primary);
+}
+
+.nav-cta {
+  background: var(--color-primary);
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+
+/* Mobile */
+.topnav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .topnav-toggle {
+    display: block;
+  }
+
+  .topnav-links {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    flex-direction: column;
+    background: var(--color-bg-card);
+    box-shadow: var(--shadow-soft);
+    border-radius: var(--radius-card);
+    padding: 16px;
+    gap: 12px;
+    display: none;
+  }
+
+  .topnav-links.open {
+    display: flex;
+  }
+}

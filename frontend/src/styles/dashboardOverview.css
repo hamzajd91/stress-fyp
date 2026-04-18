@@ -1,0 +1,199 @@
+
+/* ===== Overview Layout ===== */
+.overview-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-areas:
+    "live gauges"
+    "live alerts";
+  gap: 16px;
+}
+
+
+/* Mini metrics row */
+.mini-metrics {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.mini-metric {
+  background: var(--color-bg-app);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.mini-label {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.mini-value {
+  display: block;
+  margin-top: 4px;
+  font-weight: 700;
+  color: var(--color-text-main);
+  font-size: 13px;
+}
+
+/* Pills */
+.pill {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.pill-success {
+  background: rgba(110, 247, 200, 0.25);
+  border-color: rgba(110, 247, 200, 0.35);
+  color: var(--color-text-main);
+}
+
+.pill-warn {
+  background: rgba(255, 191, 163, 0.28);
+  border-color: rgba(255, 191, 163, 0.45);
+  color: var(--color-text-main);
+}
+
+.pill-danger {
+  background: rgba(255, 126, 121, 0.25);
+  border-color: rgba(255, 126, 121, 0.45);
+  color: var(--color-text-main);
+}
+
+.pill-info {
+  background: rgba(116, 185, 255, 0.22);
+  border-color: rgba(116, 185, 255, 0.35);
+  color: var(--color-text-main);
+}
+
+/* Gauges */
+.gauge {
+  background: var(--color-bg-app);
+  border: 1px solid var(--color-border-soft);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.gauge-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.bar {
+  height: 10px;
+  background: #fff;
+  border: 1px solid var(--color-border-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.bar-fill.stress {
+  background: var(--color-status-stress);
+}
+
+.bar-fill.fatigue {
+  background: var(--color-status-fatigue);
+}
+
+.bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
+
+/* Score grid */
+.score-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.score-card {
+  background: #fff;
+  border: 1px solid var(--color-border-soft);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.score-title {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.score-value {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text-main);
+}
+
+.score-sub {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Alerts list */
+.link-like {
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.overview-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.overview-grid-below {
+  display: grid;
+  gap: 16px;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "live"
+      "gauges"
+      "alerts";
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 720px) {
+  .mini-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px) {
+  .score-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
